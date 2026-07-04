@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+color:white;
+overflow-x:hidden;
+}
+
+section{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:40px;
+text-align:center;
+}
+
+h1{
+font-size:3rem;
+margin-bottom:20px;
+}
+
+h2{
+font-size:2rem;
+margin-bottom:20px;
+}
+
+p{
+font-size:1.2rem;
+max-width:700px;
+line-height:1.8;
+}
+
+button{
+margin-top:30px;
+padding:15px 30px;
+font-size:18px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+background:white;
+color:#ff4081;
+font-weight:bold;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+.card{
+background:rgba(255,255,255,.15);
+padding:25px;
+border-radius:20px;
+margin:20px;
+width:90%;
+max-width:700px;
+backdrop-filter:blur(10px);
+}
+
+#surprise{
+display:none;
+font-size:2rem;
+margin-top:20px;
+animation:fade 1s;
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+.heart{
+position:fixed;
+top:-20px;
+color:white;
+animation:fall 8s linear infinite;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh);
+}
+}
+</style>
+</head>
+
+<body>
+
+<section>
+<h1>❤️ For My Love ❤️</h1>
+<p>
+Every moment with you is my favorite memory.
+Thank you for making my life beautiful.
+</p>
+
+<a href="#love">
+<button>Scroll Down ❤️</button>
+</a>
+</section>
+
+<section id="love">
+
+<div class="card">
+<h2>Why I Love You 💖</h2>
+
+<p>
+❤️ Your smile makes my day brighter.<br><br>
+❤️ Your kindness inspires me.<br><br>
+❤️ Your love makes me stronger.<br><br>
+❤️ You are my best friend and my favorite person.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<h2>My Promise 🌹</h2>
+
+<p>
+No matter what happens,
+I will always respect you,
+care for you,
+support you,
+and love you with all my heart.
+</p>
+
+<button onclick="showLove()">Click for a Surprise ❤️</button>
+
+<div id="surprise">
+💖 I LOVE YOU FOREVER 💖
+<br><br>
+You are my happiest place. ❤️
+</div>
+
+</div>
+
+</section>
+
+<script>
+function showLove(){
+document.getElementById("surprise").style.display="block";
+}
+
+for(let i=0;i<30;i++){
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤️";
+h.style.left=Math.random()*100+"vw";
+h.style.animationDuration=(5+Math.random()*5)+"s";
+h.style.fontSize=(15+Math.random()*20)+"px";
+document.body.appendChild(h);
+}
+</script>
+
+</body>
+  </html>
